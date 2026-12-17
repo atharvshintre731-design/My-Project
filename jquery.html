@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://code.jquery.com/jquery-4.1.0.js" integrity="sha256-P4IlcYIfOn3YB0zga4ZJhrt/OdwjOrKSQsdxQykVcM4=" crossorigin="anonymous"></script>
+    <script>
+        $(document).ready(function()
+      {
+        $("#chngtxt").click(function()
+        {
+            $("#heading").text("welcome to jquery!");
+        });
+         $("#chngclr").click(function()
+        {
+            $("body").css("background-color","orange");
+        });
+         $("#btnhide").click(function()
+        {
+            $("#image").hide();
+        });
+        $("#btnshow").click(function()
+        {
+            $("#image").show();
+        });
+       $("#image").mouseover(function()
+       {
+         $(this).css("transform","scale(1.2)");
+       });
+       
+       $("#image").dblclick(function()
+       {
+         $(this).hide();
+       });
+       $("#image").click(function()
+       {
+       $(this).css("background-color", "");
+    });
+    $("#btnoff").on("click", function()
+     {
+    $("#imageon").attr("src", "./image/offimage1.jpg");
+     });
+ $("#btnon").on("click", function() 
+ {
+    $("#imageoff").attr("src", "./image/onbulb1.jpg");
+});
+    
+
+      });
+    </script>
+</head>
+<body>
+    <h1 id="heading">Good Morning Everyone</h1>
+    <img src="./image/onbulb1.jpg" alt="" id="imageon">
+     <img src="./image/offimage1.jpg" alt="" id="imageoff">
+    <button id="chngtxt">Change text</button>
+    <button id="chngclr">Change color</button>
+    <button id="btnon">ON</button>
+    <button id="btnoff">OFF</button>
+
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            background: rgb(247, 121, 4);
+            color: rgb(253, 249, 249);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        form{
+            background: #eb9635;
+            padding: 30px;
+            border-radius: 13px;
+        }
+        h2 {
+            color: rgb(36, 36, 32);
+            text-align: center;
+        }
+        input{
+            margin-top: 5px;
+        }
+        small{
+            display: block;
+            color: rgb(6, 10, 223);
+        }
+    </style>
+</head>
+<body>
+   <form id="loginForm">
+
+    <h2>Login</h2>
+
+    <div>
+        <label><b>USERNAME:</b></label><br>
+        <input type="text" id="username">
+        <small id="usernameError"></small>
+    </div>
+
+    <br>
+
+    <div>
+        <label><b>PASSWORD:</b></label><br>
+        <input type="password" id="password">
+        <small id="passwordError"></small>
+    </div>
+
+    <br>
+
+    <button type="submit">Login</button>
+
+</form>
+
+<script src="login.js"></script>
+    
+</body>
+</html>

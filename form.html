@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body style="background-color: cyan;">
+    <h1><u>Book Your trip</u></h1>
+    <form action="">
+        <fieldset>
+            <table>
+                <tr>
+                    <td>
+                        <label for="name"><b>Name:</b></label>
+                    </td>
+                    <td>
+                        <input type="text" placeholder="enter your full name" required>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="emailid"><b>Email ID</b>:</b></label>
+                    </td>
+                    <td>
+                        <input type="email" placeholder="abc@gmail.com" required>
+                    </td>
+                    <tr>
+                    <td>
+                        <label for="password"><b>Password:</b></label>
+                    </td>
+                    <td>
+                        <input type="password" minlength="6" maxlength="15" required>
+                    </td>
+                </tr>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="moblieno"><b>Mobile no.:</b></label>
+                    </td>
+                    <td>
+                        <input type="tel" max="13" required>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="numeroftraveler"><b>Number of traveler:</b></label>
+                    </td>
+                    <td>
+                        <input type="number"required>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="date"><b>Date:</b></label>
+                    </td>
+                    <td>
+                        <input type="date"required>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="destination"><b>Choose destination:</b></label>
+                    </td>
+                    <td>
+                        <select name="destination" id="">
+                            <option value=""><b>Select your destination</b></option>
+                            <option value="panhala">Panhala Fort</option>
+                            <option value="Raigad">Raigad Fort</option>
+                        </select>
+                    </td>
+                </tr>
+                 <tr>
+                    <td>
+                        <label for=""><b>Gender:</b></label>
+                    </td>
+                    <td>
+                        <input type="radio" name="Gender" value="male">
+                        <label for="male">Male</label>
+                        <input type="radio" name="Gender" value="female">
+                        <label for="male">Female</label>
+                    </td>
+                    <tr>
+                        <td>
+                            <label for="travel type"><b>Travel Type:</b></label>
+                        </td>
+                        <td>
+                            <input type="checkbox" value="Adventure">
+                            <label for="adventure">Adventure</label>
+                            <input type="checkbox" value="cultural">
+                            <label for="Cultural">Cultural</label>
+
+                        </td>
+                        <tr>
+                            <td>
+                                <label for="document"><b>Upload ID Proof:</b></label>
+                            </td>
+                            <td>
+                                <input type="file">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <label for="comment"><b>Additional comment</b></label>
+                            </td>
+                            <td>
+                                <textarea name="comment" row="3"cols="40"></textarea>
+                            </td>
+                        </tr>
+                    
+            </table>
+        </fieldset>
+    </form>
+    <br>
+    <input type="submit" value="Book" style="background-color: brown;">
+    <input type="reset" value="Reset" style="background-color: brown;">
+  <marquee behavior="" direction="right" scroll amout="10" loop="-1"
+    style="background-color: chocolate;">Thank You visit gain</marquee>
+</body>
+</html>
