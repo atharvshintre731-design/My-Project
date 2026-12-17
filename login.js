@@ -4,7 +4,7 @@ document.getElementById('loginForm').addEventListener('submit', function (e) {
 
     // Get input values
     let username = document.getElementById('username').value.trim();
-    let password = document.getElementById('password').value.trim();
+    let password = document.getElementById('password').value.trim(); 
 
     // Get error elements
     let usernameError = document.getElementById('usernameError');
